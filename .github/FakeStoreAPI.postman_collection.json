@@ -1,0 +1,59 @@
+{
+	"info": {
+		"_postman_id": "77e1f24d-7e33-427c-909b-6d4e1f05dd8d",
+		"name": "FakeStoreAPI",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46101819",
+		"_collection_link": "https://michael-946042.postman.co/workspace/TEST~667a9607-8b94-458f-beff-ae382061341b/collection/46101819-77e1f24d-7e33-427c-909b-6d4e1f05dd8d?action=share&source=collection_link&creator=46101819"
+	},
+	"item": [
+		{
+			"name": "FakeStore",
+			"item": [
+				{
+					"name": "All Products",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									""
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://fakestoreapi.com/products",
+							"protocol": "https",
+							"host": [
+								"fakestoreapi",
+								"com"
+							],
+							"path": [
+								"products"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
